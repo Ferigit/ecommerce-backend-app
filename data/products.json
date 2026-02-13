@@ -1,0 +1,45 @@
+
+[
+    {
+      "id": 1,
+      "name": "گوشی موبایل سامسونگ Galaxy A54",
+      "price": 12990000,
+      "category": "موبایل",
+      "stock": 50,
+      "description": "گوشی موبایل سامسونگ مدل Galaxy A54 دو سیم کارت ظرفیت 128 گیگابایت",
+      "createdAt": "2024-01-15T10:30:00.000Z",
+      "updatedAt": "2024-01-15T10:30:00.000Z",
+      "guarantee": "18 ماهه گارانتی پارس ارتباط",
+      "hasIranianProduct": false,
+      "rating": 4.5,
+      "reviewCount": 47
+    },
+    {
+      "id": 2,
+      "name": "کفش ورزشی نایکی مدل Revolution 6",
+      "price": 890000,
+      "category": "کفش ورزشی",
+      "stock": 120,
+      "description": "کفش ورزشی نایکی مردانه مدل Revolution 6 مناسب برای دویدن",
+      "createdAt": "2024-01-16T14:20:00.000Z",
+      "updatedAt": "2024-01-16T14:20:00.000Z",
+      "guarantee": null,
+      "hasIranianProduct": false,
+      "rating": 4.2,
+      "reviewCount": 89
+    },
+    {
+      "id": 3,
+      "name": "روغن موتور 10W40 بهران",
+      "price": 350000,
+      "category": "خودرو",
+      "stock": 500,
+      "description": "روغن موتور 10W40 ایرانی بهران مناسب برای خودروهای داخلی",
+      "createdAt": "2024-01-17T09:15:00.000Z",
+      "updatedAt": "2024-01-17T09:15:00.000Z",
+      "guarantee": null,
+      "hasIranianProduct": true,
+      "rating": 4.7,
+      "reviewCount": 213
+    }
+  ]
